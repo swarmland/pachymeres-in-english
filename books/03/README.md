@@ -1,0 +1,36 @@
+# Book III coverage
+
+Book III begins under Γ. on printed p. 169 and ends on p. 250 with πρὸς τὸ εὐφυλακτότερον τὸν λαόν. Book IV begins under Δ. on the [following page](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=263). Each row begins at the quoted Greek words and runs up to the next row. The spans include shared pages. Brackets around some section numbers in the edition do not interrupt the sequence.
+
+The facsimile includes [two consecutive copies of pp. 218–219](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=228), on images 228–229 and 230–231. Count the text once, within III.21. From p. 220 onward, add twelve to the printed page number to locate its PDF image.
+
+| Section | Opening words | Printed pages | Translation | Review |
+|---|---|---|---|---|
+| III.1 | Ὁ δὲ βασιλεὺς στοιχιζόμενος | [169–172](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=179) | [Chapter draft](01.md) | Open |
+| III.2 | ἐκεῖσε τοιγαροῦν πεμπομένων | [172–174](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=182) | [Chapter draft](02.md) | Open |
+| III.3 | Τότε δὴ τῷ βασιλεῖ | [174–177](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=184) | Open | Open |
+| III.4 | Ἐν δὲ τοῖς χαρίσμασιν | [177–178](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=187) | Open | Open |
+| III.5 | ταῖς γὰρ συνεχέσι μετακομίσεσι | [178–180](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=188) | Open | Open |
+| III.6 | Τῷ μὲν οὖν βασιλεῖ | [180–181](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=190) | Open | Open |
+| III.7 | Φθάνει μὲν οὖν | [181–185](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=191) | Open | Open |
+| III.8 | ἡ γὰρ Ἄννα | [185–186](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=195) | Open | Open |
+| III.9 | ἐδόκει γοῦν πρὸς τὰ παριστάντα | [186–190](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196) | Open | Open |
+| III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | Open | Open |
+| III.11 | Τότε δὲ καὶ αἰτίας | [192–193](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | Open | Open |
+| III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | Open | Open |
+| III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | Open | Open |
+| III.14 | Τὸ μέντοι περὶ τὸν παῖδα | [201–204](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=211) | Open | Open |
+| III.15 | Ἀμέλει τοι καὶ μικρὸν | [204–205](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=214) | Open | Open |
+| III.16 | Τότε τοίνυν τοῖς ἀδελφοῖς | [205–207](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=215) | Open | Open |
+| III.17 | ἦν δ’ εὐδοκιμῶν | [207–209](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=217) | Open | Open |
+| III.18 | Οὐ μὴν ἀλλ’ οὐδ’ | [209–211](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=219) | Open | Open |
+| III.19 | Τῷ μέντοι γε βασιλεῖ | [211–214](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=221) | Open | Open |
+| III.20 | Τότε τοίνυν καὶ πάλιν | [214–215](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) | Open | Open |
+| III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | Open | Open |
+| III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | Open | Open |
+| III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | Open | Open |
+| III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | Open | Open |
+| III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241) | Open | Open |
+| III.26 | Τέως δέ, πρότερον ἢ ταῦτα γενέσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | Open | Open |
+| III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | Open | Open |
+| III.28 | Τοῦ δ’ αὐτοῦ ἔτους | [244–250](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=256) | Open | Open |
