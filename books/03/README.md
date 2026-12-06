@@ -28,7 +28,7 @@ The facsimile includes [two consecutive copies of pp. 218–219](https://upload.
 | III.20 | Τότε τοίνυν καὶ πάλιν | [214–215](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) | [Chapter draft](20.md) | Open |
 | III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | [Chapter draft](21.md) | Open |
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | [Chapter draft](22.md) | Open |
-| III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | Open | Open |
+| III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | [Chapter draft](23.md) | Open |
 | III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | Open | Open |
 | III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241) | Open | Open |
 | III.26 | Τέως δέ, πρότερον ἢ ταῦτα γενέσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | Open | Open |
