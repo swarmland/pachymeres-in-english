@@ -25,7 +25,7 @@ The facsimile includes [two consecutive copies of pp. 218–219](https://upload.
 | III.17 | ἦν δ’ εὐδοκιμῶν | [207–209](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=217) | [Chapter draft](17.md) | Open |
 | III.18 | Οὐ μὴν ἀλλ’ οὐδ’ | [209–211](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=219) | [Chapter draft](18.md) | Open |
 | III.19 | Τῷ μέντοι γε βασιλεῖ | [211–214](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=221) | [Chapter draft](19.md) | Open |
-| III.20 | Τότε τοίνυν καὶ πάλιν | [214–215](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) | Open | Open |
+| III.20 | Τότε τοίνυν καὶ πάλιν | [214–215](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) | [Chapter draft](20.md) | Open |
 | III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | Open | Open |
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | Open | Open |
 | III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | Open | Open |
