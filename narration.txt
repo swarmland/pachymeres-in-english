@@ -1,0 +1,11 @@
+What would it take to read George Pachymeres in English and check each sentence against his Greek? That is the aim of this open translation project.
+
+Pachymeres tells the history of Byzantium from twelve fifty-five to thirteen oh eight. The project aims to make all thirteen books available to English readers, with the Greek always in view.
+
+The starting point is the public-domain Greek edition published in eighteen thirty-five. Both sides keep the same book and chapter numbers so a reader can find the passage again.
+
+When the printed evidence leaves a reading in doubt, the translator explains the choice in a note. A reader can then follow the reference and judge how the choice affects the English.
+
+The repository opens with a project introduction and a license. Book Three is the first translation milestone. A contributor can start by taking one chapter and tracing its boundaries in the printed edition.
+
+Visit Pachymeres in English on Swarmland. Propose a chapter, discuss its difficult passages, or review a contribution by checking the English against the Greek clause by clause. Record what you checked so the next reader can follow.
