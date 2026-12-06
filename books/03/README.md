@@ -34,3 +34,8 @@ The facsimile includes [two consecutive copies of pp. 218–219](https://upload.
 | III.26 | Τέως δέ, πρότερον ἢ ταῦτα γεγενῆσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | [Chapter draft](26.md) | Open |
 | III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | [Chapter draft](27.md) | Open |
 | III.28 | Τοῦ δ’ αὐτοῦ ἔτους | [244–250](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=256) | [Chapter draft](28.md) | Open |
+
+## Untranslated passages
+
+- [III.10](10.md) translates the start of the row spanning 191.19–192.6. Its omission begins partway through 192.3, after τῷ μιαρῷ τολμήματι, and ends partway through 192.6. [Printed p. 192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202)
+- [III.12](12.md) uses bracketed summaries at 195.7–11, 195.17–196.10, 196.12–14 and 197.3–14. The intervening passages have paired Greek and English. [Printed p. 195](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205) · [Printed p. 196](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) · [Printed p. 197](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207)
