@@ -32,5 +32,5 @@ The facsimile includes [two consecutive copies of pp. 218–219](https://upload.
 | III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | [Chapter draft](24.md) | Open |
 | III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241) | [Partial draft](25.md) | Open |
 | III.26 | Τέως δέ, πρότερον ἢ ταῦτα γενέσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | [Chapter draft](26.md) | Open |
-| III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | Open | Open |
+| III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | [Chapter draft](27.md) | Open |
 | III.28 | Τοῦ δ’ αὐτοῦ ἔτους | [244–250](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=256) | Open | Open |
