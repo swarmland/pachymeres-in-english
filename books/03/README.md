@@ -39,8 +39,8 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 
 ## Untranslated passages
 
-- [III.10](10.md) translates the start of the row spanning 191.19–192.6. Its omission begins partway through 192.3, after τῷ μιαρῷ τολμήματι, and ends before καὶ ἠρέμα on 192.6, where the translation resumes. [Printed p. 192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202)
-- [III.12](12.md) uses bracketed summaries at 195.7–11, 195.17–196.10 and 197.3–14. The first summary ends before μὴ καταθαρροῦντας on 195.11. The intervening passages have paired Greek and English. [Printed p. 195](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205) · [Printed p. 196](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) · [Printed p. 197](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207)
+- [III.10](10.md) translates the start of the row spanning 191.19–192.6. Its omission begins partway through 192.4, after ἀλλ’, and ends before καὶ ἠρέμα on 192.6, where the translation resumes. [Printed p. 192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202)
+- [III.12](12.md) now pairs all of 195.7–11. Within 195.17–196.10 and 197.3–14 the paired text covers the soldiers’ predicament and the outcome of the fighting. Brackets mark the remaining details of the engagements. [Printed p. 195](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205) · [Printed p. 196](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) · [Printed p. 197](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207)
 
 ## Dates in the edition’s chronological table
 
