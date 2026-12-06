@@ -4,6 +4,8 @@ Book III begins under Γ. on printed p. 169 and ends on p. 250 with πρὸς τ
 
 The facsimile includes [two consecutive copies of pp. 218–219](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=228), on images 228–229 and 230–231. Count the text once, within III.21. From p. 220 onward, add twelve to the printed page number to locate its PDF image.
 
+The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his preface he explains that he sometimes paraphrased Pachymeres to make the sense clear to readers of Latin. One example occurs at 172.8. The Greek says the patriarch travelled on foot, while the Latin gives him a journey partly by land and partly by sea. The English follows the Greek, and the chapter note records the difference. [Possinus’s preface, p. xi](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=9) · [III.1, 172.8](01.md)
+
 | Section | Opening words | Printed pages | Translation | Review |
 |---|---|---|---|---|
 | III.1 | Ὁ δὲ βασιλεὺς στοιχιζόμενος | [169–172](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=179) | [Chapter draft](01.md) | Open |
