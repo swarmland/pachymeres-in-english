@@ -15,7 +15,7 @@ The facsimile includes [two consecutive copies of pp. 218–219](https://upload.
 | III.7 | Φθάνει μὲν οὖν | [181–185](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=191) | [Chapter draft](07.md) | Open |
 | III.8 | ἡ γὰρ Ἄννα | [185–186](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=195) | [Chapter draft](08.md) | Open |
 | III.9 | ἐδόκει γοῦν πρὸς τὰ παριστάντα | [186–190](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196) | [Chapter draft](09.md) | Open |
-| III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | Open | Open |
+| III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | [Partial draft](10.md) | Open |
 | III.11 | Τότε δὲ καὶ αἰτίας | [192–193](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | Open | Open |
 | III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | Open | Open |
 | III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | Open | Open |
