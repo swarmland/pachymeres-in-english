@@ -18,7 +18,7 @@ The facsimile includes [two consecutive copies of pp. 218–219](https://upload.
 | III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | [Partial draft](10.md) | Open |
 | III.11 | Τότε δὲ καὶ αἰτίας | [192–193](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | [Chapter draft](11.md) | Open |
 | III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | [Partial draft](12.md) | Open |
-| III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | Open | Open |
+| III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | [Chapter draft](13.md) | Open |
 | III.14 | Τὸ μέντοι περὶ τὸν παῖδα | [201–204](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=211) | Open | Open |
 | III.15 | Ἀμέλει τοι καὶ μικρὸν | [204–205](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=214) | Open | Open |
 | III.16 | Τότε τοίνυν τοῖς ἀδελφοῖς | [205–207](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=215) | Open | Open |
