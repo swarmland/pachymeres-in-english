@@ -4,3 +4,5 @@ Pachymeres in English: Open English translation of George Pachymeres's 13-book h
 [Book III chapter drafts, coverage and review status](books/03/README.md)
 
 Consult the [Book III glossary](GLOSSARY.md) for court titles and names shared by several people.
+
+From the repository root, run `python3 scripts/render_book.py book-iii.html` to build a standalone reading copy with parallel Greek and English, textual notes and a linked chapter index. Open `book-iii.html` in a browser.
