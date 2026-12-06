@@ -41,3 +41,15 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 
 - [III.10](10.md) translates the start of the row spanning 191.19–192.6. Its omission begins partway through 192.3, after τῷ μιαρῷ τολμήματι, and ends before καὶ ἠρέμα on 192.6, where the translation resumes. [Printed p. 192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202)
 - [III.12](12.md) uses bracketed summaries at 195.7–11, 195.17–196.10 and 197.3–14. The first summary ends before μὴ καταθαρροῦντας on 195.11. The intervening passages have paired Greek and English. [Printed p. 195](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205) · [Printed p. 196](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) · [Printed p. 197](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207)
+
+## Dates in the edition’s chronological table
+
+The *Chronologicus* at the back of the volume assigns years to events that Pachymeres often dates by a feast, a season or their place in the narrative. The dates below follow that table.
+
+| Year in the table | Events and chapter references |
+|---|---|
+| 1261 | The patriarch crowns Michael again in Constantinople. The table places John’s loss of sight on Christmas Day and also lists the punishment of Holobolos under this year. [III.2](02.md) · [III.10](10.md) · [III.11](11.md) · [Chronologicus, p. 753](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=765) |
+| 1262 | The table groups the patriarch’s excommunication of Michael with the uprising of villagers who believed the claimant to be Theodore’s son John. [III.12](12.md) · [III.13](13.md) · [III.14](14.md) · [Chronologicus, p. 753](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=765) |
+| 1263 | The island campaign and Michael’s embassy to the pope appear under the same year. [III.15](15.md) · [III.18](18.md) · [Chronologicus, p. 753](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=765) |
+| 1264 | The table places the western settlement and the appearance of the comet here. It describes the comet as a summer event. Pachymeres gives the longer interval “from spring to autumn” at 223.13–14. [III.20](20.md) · [III.23](23.md) · [Chronologicus, p. 753](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=765) |
+| 1265 | The table lists the sultan’s escape, the patriarch’s rebuke and the marriage alliance with the western despot Michael. It cites chapter 28 for the alliance. In the Greek text the marriage occupies chapter 27, and chapter 28 opens with the alarm at Nicaea. [III.25](25.md) · [III.26](26.md) · [III.27](27.md) · [III.28](28.md) · [Chronologicus, p. 754](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=766) |
