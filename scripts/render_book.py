@@ -6,6 +6,7 @@ from itertools import groupby
 from pathlib import Path
 
 BOOK = Path(__file__).resolve().parents[1] / "books" / "03"
+FACSIMILE = "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf"
 INLINE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)|\*\*(.+?)\*\*|\*([^*]+)\*")
 
 
@@ -54,6 +55,12 @@ def blocks(source, chapters, is_chapter):
                 if len(row) != len(header):
                     raise ValueError(f"Wrong number of cells: {row[0]}")
                 yield "<tr>"
+                if is_chapter:
+                    reference = row[0].strip()
+                    page = int(reference.split(".", 1)[0])
+                    # The scan contains two copies of printed pages 218 and 219.
+                    image = page + (10 if page < 220 else 12)
+                    row[0] = f"[{reference}]({FACSIMILE}#page={image})"
                 for i, cell in enumerate(row):
                     lang = ' lang="grc"' if is_chapter and i == 1 else ""
                     yield f"<td{lang}>" + inline(cell.strip(), chapters) + "</td>"
