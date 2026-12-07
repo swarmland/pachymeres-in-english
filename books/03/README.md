@@ -12,8 +12,8 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.2 | ἐκεῖσε τοιγαροῦν πεμπομένων | [172–174](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=182) | [Translation](02.md) | [Merged PR #2](https://github.com/swarmland/pachymeres-in-english/pull/2) |
 | III.3 | Τότε δὴ τῷ βασιλεῖ | [174–177](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=184) | [Translation](03.md) | [Merged PR #3](https://github.com/swarmland/pachymeres-in-english/pull/3) |
 | III.4 | Ἐν δὲ τοῖς χαρίσμασιν | [177–178](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=187) | [Translation](04.md) | [Merged PR #4](https://github.com/swarmland/pachymeres-in-english/pull/4) |
-| III.5 | ταῖς γὰρ συνεχέσι μετακομίσεσι | [178–180](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=188) | [Chapter draft](05.md) | Open |
-| III.6 | Τῷ μὲν οὖν βασιλεῖ | [180–181](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=190) | [Chapter draft](06.md) | Open |
+| III.5 | ταῖς γὰρ συνεχέσι μετακομίσεσι | [178–180](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=188) | [Translation](05.md) | [Merged PR #5](https://github.com/swarmland/pachymeres-in-english/pull/5) |
+| III.6 | Τῷ μὲν οὖν βασιλεῖ | [180–181](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=190) | [Translation](06.md) | [Merged PR #6](https://github.com/swarmland/pachymeres-in-english/pull/6) |
 | III.7 | Φθάνει μὲν οὖν | [181–185](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=191) | [Chapter draft](07.md) | Open |
 | III.8 | ἡ γὰρ Ἄννα | [185–186](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=195) | [Chapter draft](08.md) | Open |
 | III.9 | ἐδόκει γοῦν πρὸς τὰ παριστάντα | [186–190](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196) | [Chapter draft](09.md) | Open |
