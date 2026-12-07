@@ -15,6 +15,7 @@ The Greek forms below retain the case used in the cited passage. The English col
 | grand domestic | μέγας δομέστικος | The emperor’s father, recalled here as a colleague of the Caesar Romanos. | [III.22, 222.1–6](books/03/22.md) |
 | grand duke | τοῦ μεγάλου δουκὸς | Alexios Philanthropenos received this dignity after the death of its previous holder, Laskaris. | [III.16, 206.10–15](books/03/16.md) |
 | grand steward | τοῦ μεγάλου οἰκονόμου | Theodore Xiphilinos, summoned alongside the chartophylax Bekkos. | [III.24, 226.7–15](books/03/24.md) |
+| mepe | τῷ Μέπε Ἰβηρίας Δαυὶδ | David, ruler of Iberia. | [III.21, 216.12–18](books/03/21.md) |
 | parakoimomenos | παρακοιμώμενον | Makrenos, who accompanied Alexios Philes. | [III.16, 205.18–206.3](books/03/16.md) |
 | protostrator | ὁ πρωτοστράτωρ | Alexios Philanthropenos held this title while commanding the fleet. | [III.16, 206.3–10](books/03/16.md) |
 | sebastokrator | σεβαστοκράτορα | Constantine, whom the emperor sent to Monemvasia. | [III.16, 205.14–18](books/03/16.md) |
