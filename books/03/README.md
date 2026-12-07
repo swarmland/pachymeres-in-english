@@ -47,7 +47,7 @@ One bracketed omission remains in the paired text. The chapter review covers the
 
 ## Printed apparatus
 
-The 35 locators link to the pages where Bekker records variants and conjectures beneath the Greek. The chapter links lead to the notes that discuss them.
+The 36 locators link to the pages where Bekker records variants and conjectures beneath the Greek. The chapter links lead to the notes that discuss them.
 
 | Chapter notes | Printed page and line |
 |---|---|
@@ -65,7 +65,7 @@ The 35 locators link to the pages where Bekker records variants and conjectures 
 | [III.21](21.md#notes-on-the-text) | [216.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=226), [217.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=227) |
 | [III.22](22.md#notes-on-the-text) | [221.16](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) |
 | [III.24](24.md#notes-on-the-text) | [225.19](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237), [227.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=239), [228.14](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=240) |
-| [III.25](25.md#notes-on-the-text) | [236.11](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=248) |
+| [III.25](25.md#notes-on-the-text) | [234.4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=246), [236.11](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=248) |
 | [III.26](26.md#notes-on-the-text) | [242.2](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) |
 | [III.27](27.md#notes-on-the-text) | [242.15](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254), [242.16](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) |
 | [III.28](28.md#notes-on-the-text) | [245.20](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=257), [246.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=258), [248.4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=260) |
