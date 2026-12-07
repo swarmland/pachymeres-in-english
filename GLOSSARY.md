@@ -21,6 +21,13 @@ The Greek forms below retain the case used in the cited passage. The English col
 | sebastokrator | σεβαστοκράτορα | Constantine, whom the emperor sent to Monemvasia. | [III.16, 205.14–18](books/03/16.md) |
 | sebastokrator | τοῦ σεβαστοκράτορος Τορνικίου | Tornikios, identified through his son-in-law John. | [III.27, 242.18–243.7](books/03/27.md) |
 
+## Naval personnel
+
+| English | Greek in context | Role in this passage | Passage |
+|---|---|---|---|
+| Gasmouloi | τὸ γὰρ Γασμουλικὸν | Men assigned to fight aboard the fleet. In III.9 Pachymeres identifies them as people of mixed Roman and Latin ancestry. | [III.17, 209.6–12](books/03/17.md) · [III.9, 188.8–16](books/03/09.md) |
+| proselontes | τοὺς δέ γε λεγομένους προσελῶντας | Men assigned solely to rowing. | [III.17, 209.6–12](books/03/17.md) |
+
 ## Personal names
 
 | English | Greek in context | Identification | Passage |
