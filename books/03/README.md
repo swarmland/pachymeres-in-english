@@ -45,6 +45,31 @@ One bracketed omission remains in the paired text. The chapter review covers the
 |---|---|---|
 | [III.10](10.md) | [192.4–5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At ἐξοπτῆσαι τῷ νεανίσκῳ on 192.5, with the men’s act and John’s gradual loss of sight. |
 
+## Printed apparatus
+
+The 35 locators link to the pages where Bekker records variants and conjectures beneath the Greek. The chapter links lead to the notes that discuss them.
+
+| Chapter notes | Printed page and line |
+|---|---|
+| [III.1](01.md#notes-on-the-text) | [169.16](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=179), [172.2](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=182), [172.7](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=182) |
+| [III.3](03.md#notes-on-the-text) | [175.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=185) |
+| [III.4](04.md#notes-on-the-text) | [178.2](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=188) |
+| [III.7](07.md#notes-on-the-text) | [181.19](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=191) |
+| [III.9](09.md#notes-on-the-text) | [186.17](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196), [187.3](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=197), [189.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=199) |
+| [III.11](11.md#notes-on-the-text) | [193.8](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) |
+| [III.12](12.md#notes-on-the-text) | [195.10](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205), [196.5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206), [197.9](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207) |
+| [III.13](13.md#notes-on-the-text) | [200.5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=210), [200.15](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=210), [200.18](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=210), [201.15](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=211) |
+| [III.14](14.md#notes-on-the-text) | [203.4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=213), [203.9](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=213), [203.14](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=213) |
+| [III.19](19.md#notes-on-the-text) | [213.5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=223) |
+| [III.20](20.md#notes-on-the-text) | [214.17](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) |
+| [III.21](21.md#notes-on-the-text) | [216.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=226), [217.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=227) |
+| [III.22](22.md#notes-on-the-text) | [221.16](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) |
+| [III.24](24.md#notes-on-the-text) | [225.19](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237), [227.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=239), [228.14](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=240) |
+| [III.25](25.md#notes-on-the-text) | [236.11](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=248) |
+| [III.26](26.md#notes-on-the-text) | [242.2](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) |
+| [III.27](27.md#notes-on-the-text) | [242.15](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254), [242.16](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) |
+| [III.28](28.md#notes-on-the-text) | [245.20](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=257), [246.6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=258), [248.4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=260) |
+
 ## Dates in the edition’s chronological table
 
 The *Chronologicus* at the back of the volume assigns years to events that Pachymeres often dates by a feast, a season or their place in the narrative. The dates below follow that table.

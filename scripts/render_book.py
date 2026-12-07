@@ -10,15 +10,15 @@ FACSIMILE = "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_18
 INLINE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)|\*\*(.+?)\*\*|\*([^*]+)\*")
 
 
-def inline(source, chapters):
+def inline(source, anchors):
     def replace(match):
         label, url, strong, emphasis = match.groups()
         if url is not None:
-            if url in chapters:
-                url = "#" + chapters[url]
+            if url in anchors:
+                url = "#" + anchors[url]
             elif not url.startswith("https://"):
                 raise ValueError(f"Unresolved reference {url!r}")
-            return f'<a href="{escape(url, quote=True)}">{inline(label, chapters)}</a>'
+            return f'<a href="{escape(url, quote=True)}">{inline(label, anchors)}</a>'
         tag = "strong" if strong else "em"
         return f"<{tag}>{escape(strong or emphasis)}</{tag}>"
 
@@ -37,7 +37,8 @@ def block_type(line):
     return "paragraph" if line else "blank"
 
 
-def blocks(source, chapters, is_chapter):
+def blocks(source, anchors, chapter_anchor=None):
+    is_chapter = chapter_anchor is not None
     for kind, group in groupby(source.splitlines(), block_type):
         lines = list(group)
         if kind == "blank":
@@ -49,7 +50,7 @@ def blocks(source, chapters, is_chapter):
                 raise ValueError("Invalid Markdown table separator")
             yield '<div class="scroll"><table><thead><tr>'
             for cell in header:
-                yield '<th scope="col">' + inline(cell.strip(), chapters) + "</th>"
+                yield '<th scope="col">' + inline(cell.strip(), anchors) + "</th>"
             yield "</tr></thead><tbody>"
             for row in body:
                 if len(row) != len(header):
@@ -63,20 +64,23 @@ def blocks(source, chapters, is_chapter):
                     row[0] = f"[{reference}]({FACSIMILE}#page={image})"
                 for i, cell in enumerate(row):
                     lang = ' lang="grc"' if is_chapter and i == 1 else ""
-                    yield f"<td{lang}>" + inline(cell.strip(), chapters) + "</td>"
+                    yield f"<td{lang}>" + inline(cell.strip(), anchors) + "</td>"
                 yield "</tr>"
             yield "</tbody></table></div>"
         elif kind == "- ":
             yield "<ul>"
             for line in lines:
-                yield "<li>" + inline(line[2:], chapters) + "</li>"
+                yield "<li>" + inline(line[2:], anchors) + "</li>"
             yield "</ul>"
         elif kind in ("# ", "## "):
             level = len(kind.strip()) + int(is_chapter)
             for line in lines:
-                yield f"<h{level}>" + inline(line[len(kind):], chapters) + f"</h{level}>"
+                notes_id = ""
+                if is_chapter and line == "## Notes on the text":
+                    notes_id = f' id="{chapter_anchor}-notes"'
+                yield f"<h{level}{notes_id}>" + inline(line[len(kind):], anchors) + f"</h{level}>"
         else:
-            yield "<p>" + inline(" ".join(lines), chapters) + "</p>"
+            yield "<p>" + inline(" ".join(lines), anchors) + "</p>"
 
 
 def render():
@@ -85,6 +89,11 @@ def render():
     if not names or len(set(names)) != len(names) or set(names) != {p.name for p in BOOK.glob("[0-9]*.md")}:
         raise ValueError("Index and chapter files disagree")
     chapters = {name: "chapter-" + name[:-3] for name in names}
+    anchors = dict(chapters)
+    anchors.update(
+        (f"{name}#notes-on-the-text", f"{anchor}-notes")
+        for name, anchor in chapters.items()
+    )
     yield """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pachymeres in English · Book III</title><style>
@@ -95,11 +104,11 @@ section td:nth-child(2),section td:nth-child(3){width:45%;min-width:13em}
 section{margin-top:3rem}li{margin-bottom:.45em}
 @media print{body{max-width:none}.scroll{overflow:visible}section{break-before:page}}
 </style></head><body><main><nav id="contents" aria-label="Book III contents">"""
-    yield from blocks(index, chapters, False)
+    yield from blocks(index, anchors)
     yield "</nav>"
     for name, anchor in chapters.items():
         yield f'<section id="{anchor}">'
-        yield from blocks((BOOK / name).read_text(encoding="utf-8"), chapters, True)
+        yield from blocks((BOOK / name).read_text(encoding="utf-8"), anchors, anchor)
         yield '<p><a href="#contents">Return to contents</a></p></section>'
     yield "</main></body></html>"
 
