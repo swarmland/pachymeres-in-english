@@ -32,15 +32,21 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | [Translation](22.md) | [Merged PR #22](https://github.com/swarmland/pachymeres-in-english/pull/22) |
 | III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | [Translation](23.md) | [Merged PR #23](https://github.com/swarmland/pachymeres-in-english/pull/23) |
 | III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | [Translation](24.md) | [Merged PR #24](https://github.com/swarmland/pachymeres-in-english/pull/24) |
-| III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241)  | [Translation](25.md) | Paired text for 229.3–240.22 |
+| III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241)  | [Translation](25.md) | [Completed in PR #36](https://github.com/swarmland/pachymeres-in-english/pull/36) |
 | III.26 | Τέως δέ, πρότερον ἢ ταῦτα γεγενῆσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | [Translation](26.md) | [Merged PR #26](https://github.com/swarmland/pachymeres-in-english/pull/26) |
 | III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | [Translation](27.md) | [Merged PR #27](https://github.com/swarmland/pachymeres-in-english/pull/27) |
 | III.28 | Τοῦ δ’ αὐτοῦ ἔτους | [244–250](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=256) | [Translation](28.md) | [Merged PR #28](https://github.com/swarmland/pachymeres-in-english/pull/28) |
 
 ## Untranslated passages
 
-- [III.10](10.md) translates the start of the row spanning 191.19–192.6. Its omission begins partway through 192.4, after ἀλλ’, and ends before καὶ ἠρέμα on 192.6, where the translation resumes. [Printed p. 192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202)
-- [III.12](12.md) now pairs all of 195.7–11 and 196.12–14. Within 195.17–196.10 and 197.3–14 the paired text covers the soldiers’ predicament and the outcome of the fighting. Brackets mark the remaining details of the engagements. [Printed p. 195](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205) · [Printed p. 196](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) · [Printed p. 197](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207)
+Four bracketed omissions remain in the paired text. The chapter reviews cover the surrounding passages, and the complete-run audit remains open.
+
+| Chapter | Omitted span | Where the paired text resumes |
+|---|---|---|
+| [III.10](10.md) | [192.4–6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At 192.6, with the gradual loss of John’s sight. |
+| [III.12](12.md) | [196.2–4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.5, with the soldiers at a loss. |
+| [III.12](12.md) | [196.6–7](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.8, with the failure of the fire to dislodge the villagers. |
+| [III.12](12.md) | [197.7–10](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207) | At 197.10, with fear of danger on every side. |
 
 ## Dates in the edition’s chronological table
 
