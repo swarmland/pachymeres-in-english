@@ -16,8 +16,8 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.6 | Τῷ μὲν οὖν βασιλεῖ | [180–181](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=190) | [Translation](06.md) | [Merged PR #6](https://github.com/swarmland/pachymeres-in-english/pull/6) |
 | III.7 | Φθάνει μὲν οὖν | [181–185](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=191) | [Translation](07.md) | [Merged PR #7](https://github.com/swarmland/pachymeres-in-english/pull/7) |
 | III.8 | ἡ γὰρ Ἄννα | [185–186](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=195) | [Translation](08.md) | [Merged PR #8](https://github.com/swarmland/pachymeres-in-english/pull/8) |
-| III.9 | ἐδόκει γοῦν πρὸς τὰ παριστάντα | [186–190](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196) | [Chapter draft](09.md) | Open |
-| III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | [Partial draft](10.md) | Open |
+| III.9 | ἐδόκει γοῦν πρὸς τὰ παριστάντα | [186–190](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196) | [Translation](09.md) | [Merged PR #9](https://github.com/swarmland/pachymeres-in-english/pull/9) |
+| III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | [Partial draft](10.md) | Open · [Partial review merged](https://github.com/swarmland/pachymeres-in-english/pull/10) |
 | III.11 | Τότε δὲ καὶ αἰτίας | [192–193](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | [Chapter draft](11.md) | Open |
 | III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | [Partial draft](12.md) | Open |
 | III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | [Chapter draft](13.md) | Open |
