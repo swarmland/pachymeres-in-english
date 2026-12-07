@@ -32,7 +32,7 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | [Translation](22.md) | [Merged PR #22](https://github.com/swarmland/pachymeres-in-english/pull/22) |
 | III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | [Translation](23.md) | [Merged PR #23](https://github.com/swarmland/pachymeres-in-english/pull/23) |
 | III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | [Translation](24.md) | [Merged PR #24](https://github.com/swarmland/pachymeres-in-english/pull/24) |
-| III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241) | [Chapter draft](25.md) | [230.12–231.19 merged in PR #25](https://github.com/swarmland/pachymeres-in-english/pull/25). [238.9–240.22 merged in PR #29](https://github.com/swarmland/pachymeres-in-english/pull/29). [233.15–235.4 merged in PR #30](https://github.com/swarmland/pachymeres-in-english/pull/30). Remaining spans open. |
+| III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241)  | [Translation](25.md) | Paired text for 229.3–240.22 |
 | III.26 | Τέως δέ, πρότερον ἢ ταῦτα γεγενῆσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | [Translation](26.md) | [Merged PR #26](https://github.com/swarmland/pachymeres-in-english/pull/26) |
 | III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | [Translation](27.md) | [Merged PR #27](https://github.com/swarmland/pachymeres-in-english/pull/27) |
 | III.28 | Τοῦ δ’ αὐτοῦ ἔτους | [244–250](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=256) | [Translation](28.md) | [Merged PR #28](https://github.com/swarmland/pachymeres-in-english/pull/28) |
@@ -41,8 +41,6 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 
 - [III.10](10.md) translates the start of the row spanning 191.19–192.6. Its omission begins partway through 192.4, after ἀλλ’, and ends before καὶ ἠρέμα on 192.6, where the translation resumes. [Printed p. 192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202)
 - [III.12](12.md) now pairs all of 195.7–11 and 196.12–14. Within 195.17–196.10 and 197.3–14 the paired text covers the soldiers’ predicament and the outcome of the fighting. Brackets mark the remaining details of the engagements. [Printed p. 195](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=205) · [Printed p. 196](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) · [Printed p. 197](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207)
-
-- [III.25](25.md) has one open span at 235.4–238.9. The chapter introduction identifies its Greek endpoints.
 
 ## Dates in the edition’s chronological table
 
