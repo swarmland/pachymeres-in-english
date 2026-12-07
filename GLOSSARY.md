@@ -34,6 +34,15 @@ The Greek forms below retain the case used in the cited passage. The English col
 |---|---|---|---|
 | Alexios Philes | ὁ Φιλῆς Ἀλέξιος | The grand domestic in Constantine’s party. | [III.16, 205.18–206.3](books/03/16.md) |
 | Alexios Philanthropenos | ὁ Φιλανθρωπηνὸς ὁ πρωτοστράτωρ Ἀλέξιος | The fleet commander introduced immediately after Philes and Makrenos. | [III.16, 206.3–10](books/03/16.md) |
+| John | ὁ τοῦ Λάσκαρι πατὴρ Ἰωάννης | The earlier emperor, father of Laskaris and husband of Anna the German. | [III.7, 181.9–15](books/03/07.md) |
+| John | συνάρχειν τὸν Ἰωάννην | The young co-ruler whose continued rule troubles Emperor Michael. | [III.10, 190.16–191.1](books/03/10.md) |
+| John | τῷ μὲν δεσπότῃ Ἰωάννῃ | The emperor’s brother, who receives command of the western land campaign. | [III.16, 205.7–14](books/03/16.md) |
+| John | ὧν ὁ μὲν Ἰωάννης | The western despot Michael’s legitimate son, held by the emperor as a hostage and identified as Tornikios’s son-in-law. | [III.27, 242.18–243.7](books/03/27.md) |
+| John | ἕτερος δ’ ἐκ νοθείας ὁ Ἰωάννης | The western despot Michael’s other son named John, born outside marriage. | [III.27, 242.18–243.7](books/03/27.md) |
+| Michael | ὁ βασιλεὺς Μιχαὴλ | The reigning emperor, who falls in love with Anna the German. | [III.7, 181.9–15](books/03/07.md) |
+| Michael | τῷ δεσπότῃ Μιχαὴλ | The western despot, whom the patriarch calls a fellow worshipper of Christ when rebuking the emperor. | [III.26, 241.8–15](books/03/26.md) |
+| Michael | ὁ Καντακουζηνὸς Μιχαὴλ | The magnate who accompanies the despot John and later becomes grand constable. | [III.16, 205.18–206.3](books/03/16.md) |
+| Michael | τὸν τῆς Μάρθας υἱὸν Μιχαὴλ | The son of Martha and nephew of the emperor, married to a daughter of Alexios Philanthropenos. | [III.16, 206.10–15](books/03/16.md) |
 | Nikephoros | τοῦ Νικηφόρου | The prelate who ordained the bishops whose right to concelebrate is at issue. | [III.2, 173.10–15](books/03/02.md) |
 | Nikephoros | ὁ δέ γε Νικηφόρος | The widowed despot to whom Anna is betrothed. | [III.27, 243.7–12](books/03/27.md) |
 | Nogas | Νογᾷ | Ruler of the western Tocharoi. The emperor gives him his daughter Euphrosyne. | [III.5, 180.8–14](books/03/05.md) |
