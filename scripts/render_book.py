@@ -6,7 +6,7 @@ from itertools import groupby
 from pathlib import Path
 
 BOOKS = Path(__file__).resolve().parents[1] / "books"
-BOOK_DIRECTORIES = {"III": "03", "IV": "04"}
+BOOK_DIRECTORIES = {"III": "03", "IV": "04", "V": "05"}
 FACSIMILE = "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf"
 INLINE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)|\*\*(.+?)\*\*|\*([^*]+)\*")
 
