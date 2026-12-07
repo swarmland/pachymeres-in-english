@@ -15,10 +15,18 @@ The Greek forms below retain the case used in the cited passage. The English col
 | grand domestic | μέγας δομέστικος | The emperor’s father, recalled here as a colleague of the Caesar Romanos. | [III.22, 222.1–6](books/03/22.md) |
 | grand duke | τοῦ μεγάλου δουκὸς | Alexios Philanthropenos received this dignity after the death of its previous holder, Laskaris. | [III.16, 206.10–15](books/03/16.md) |
 | grand steward | τοῦ μεγάλου οἰκονόμου | Theodore Xiphilinos, summoned alongside the chartophylax Bekkos. | [III.24, 226.7–15](books/03/24.md) |
+| mepe | τῷ Μέπε Ἰβηρίας Δαυὶδ | David, ruler of Iberia. | [III.21, 216.12–18](books/03/21.md) |
 | parakoimomenos | παρακοιμώμενον | Makrenos, who accompanied Alexios Philes. | [III.16, 205.18–206.3](books/03/16.md) |
 | protostrator | ὁ πρωτοστράτωρ | Alexios Philanthropenos held this title while commanding the fleet. | [III.16, 206.3–10](books/03/16.md) |
 | sebastokrator | σεβαστοκράτορα | Constantine, whom the emperor sent to Monemvasia. | [III.16, 205.14–18](books/03/16.md) |
 | sebastokrator | τοῦ σεβαστοκράτορος Τορνικίου | Tornikios, identified through his son-in-law John. | [III.27, 242.18–243.7](books/03/27.md) |
+
+## Naval personnel
+
+| English | Greek in context | Role in this passage | Passage |
+|---|---|---|---|
+| Gasmouloi | τὸ γὰρ Γασμουλικὸν | Men assigned to fight aboard the fleet. In III.9 Pachymeres identifies them as people of mixed Roman and Latin ancestry. | [III.17, 209.6–12](books/03/17.md) · [III.9, 188.8–16](books/03/09.md) |
+| proselontes | τοὺς δέ γε λεγομένους προσελῶντας | Men assigned solely to rowing. | [III.17, 209.6–12](books/03/17.md) |
 
 ## Personal names
 
