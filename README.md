@@ -3,7 +3,7 @@ Pachymeres in English: Open English translation of George Pachymeres's 13-book h
 
 [Book III chapter drafts, coverage and review status](books/03/README.md)
 
-[Book IV coverage and opening excerpt](books/04/README.md)
+[Book IV coverage and translation](books/04/README.md)
 
 Consult the [Book III glossary](GLOSSARY.md) for court titles and names shared by several people.
 
