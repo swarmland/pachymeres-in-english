@@ -43,7 +43,7 @@ Four bracketed omissions remain in the paired text. The chapter reviews cover th
 
 | Chapter | Omitted span | Where the paired text resumes |
 |---|---|---|
-| [III.10](10.md) | [192.4–6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At 192.6, with the gradual loss of John’s sight. |
+| [III.10](10.md) | [192.4–5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At τοὺς ὀφθαλμοὺς on 192.5, with the injury to John’s eyes and his gradual loss of sight. |
 | [III.12](12.md) | [196.2–4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At βάλλεσθαι on 196.4, with the soldiers unable to hit the villagers in return. |
 | [III.12](12.md) | [196.7, after ἐγγίζοντας](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.8, with the failure of the fire to dislodge the villagers. |
 | [III.12](12.md) | [197.8–10, after ἔχοντας](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207) | At κατολιγωρεῖν on 197.10, with the soldiers paying too little heed. |
