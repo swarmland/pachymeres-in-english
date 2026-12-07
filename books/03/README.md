@@ -43,7 +43,7 @@ One bracketed omission remains in the paired text. The chapter review covers the
 
 | Chapter | Omitted span | Where the paired text resumes |
 |---|---|---|
-| [III.10](10.md) | [192.4–5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At τοὺς ὀφθαλμοὺς on 192.5, with the injury to John’s eyes and his gradual loss of sight. |
+| [III.10](10.md) | [192.4–5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At ἐξοπτῆσαι τῷ νεανίσκῳ on 192.5, with the men’s act and John’s gradual loss of sight. |
 
 ## Printed apparatus
 
