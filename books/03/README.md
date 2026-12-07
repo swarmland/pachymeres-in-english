@@ -31,7 +31,7 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | [Translation](21.md) | [Merged PR #21](https://github.com/swarmland/pachymeres-in-english/pull/21) |
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | [Translation](22.md) | [Merged PR #22](https://github.com/swarmland/pachymeres-in-english/pull/22) |
 | III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | [Translation](23.md) | [Merged PR #23](https://github.com/swarmland/pachymeres-in-english/pull/23) |
-| III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | [Chapter draft](24.md) | Open |
+| III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | [Translation](24.md) | [Merged PR #24](https://github.com/swarmland/pachymeres-in-english/pull/24) |
 | III.25 | Ἀναληπτέον καὶ τὸ τοῦ σουλτὰν | [229–240](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=241) | [Chapter draft](25.md) | Open |
 | III.26 | Τέως δέ, πρότερον ἢ ταῦτα γεγενῆσθαι | [241–242](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=253) | [Chapter draft](26.md) | Open |
 | III.27 | ἐπειδὴ γὰρ πολλάκις ἀποστείλας | [242–244](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=254) | [Chapter draft](27.md) | Open |
