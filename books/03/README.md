@@ -48,6 +48,31 @@ Four bracketed omissions remain in the paired text. The chapter reviews cover th
 | [III.12](12.md) | [196.6–7](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.8, with the failure of the fire to dislodge the villagers. |
 | [III.12](12.md) | [197.7–10](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207) | At 197.10, with fear of danger on every side. |
 
+## Printed apparatus
+
+The chapter notes account for 35 entries beneath the Greek. The page and line references below give their locations in the 1835 printing.
+
+| Chapter | Entries |
+|---|---|
+| [III.1](01.md) | 169.16, 172.2, 172.7 |
+| [III.3](03.md) | 175.6 |
+| [III.4](04.md) | 178.2 |
+| [III.7](07.md) | 181.19 |
+| [III.9](09.md) | 186.17, 187.3, 189.6 |
+| [III.11](11.md) | 193.8 |
+| [III.12](12.md) | 195.10, 196.5, 197.9 |
+| [III.13](13.md) | 200.5, 200.15, 200.18, 201.15 |
+| [III.14](14.md) | 203.4, 203.9, 203.14 |
+| [III.19](19.md) | 213.5 |
+| [III.20](20.md) | 214.17 |
+| [III.21](21.md) | 216.6, 217.6 |
+| [III.22](22.md) | 221.16 |
+| [III.24](24.md) | 225.19, 227.6, 228.14 |
+| [III.25](25.md) | 236.11 |
+| [III.26](26.md) | 242.2 |
+| [III.27](27.md) | 242.15, 242.16 |
+| [III.28](28.md) | 245.20, 246.6, 248.4 |
+
 ## Dates in the edition’s chronological table
 
 The *Chronologicus* at the back of the volume assigns years to events that Pachymeres often dates by a feast, a season or their place in the narrative. The dates below follow that table.
