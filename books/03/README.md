@@ -8,8 +8,8 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 
 | Section | Opening words | Printed pages | Translation | Review |
 |---|---|---|---|---|
-| III.1 | Ὁ δὲ βασιλεὺς στοιχιζόμενος | [169–172](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=179) | [Chapter draft](01.md) | Open |
-| III.2 | ἐκεῖσε τοιγαροῦν πεμπομένων | [172–174](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=182) | [Chapter draft](02.md) | Open |
+| III.1 | Ὁ δὲ βασιλεὺς στοιχιζόμενος | [169–172](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=179) | [Translation](01.md) | [Merged PR #1](https://github.com/swarmland/pachymeres-in-english/pull/1) |
+| III.2 | ἐκεῖσε τοιγαροῦν πεμπομένων | [172–174](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=182) | [Translation](02.md) | [Merged PR #2](https://github.com/swarmland/pachymeres-in-english/pull/2) |
 | III.3 | Τότε δὴ τῷ βασιλεῖ | [174–177](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=184) | [Chapter draft](03.md) | Open |
 | III.4 | Ἐν δὲ τοῖς χαρίσμασιν | [177–178](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=187) | [Chapter draft](04.md) | Open |
 | III.5 | ταῖς γὰρ συνεχέσι μετακομίσεσι | [178–180](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=188) | [Chapter draft](05.md) | Open |
