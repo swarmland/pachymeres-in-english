@@ -28,7 +28,7 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.18 | Οὐ μὴν ἀλλ’ οὐδ’ | [209–211](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=219) | [Translation](18.md) | [Merged PR #18](https://github.com/swarmland/pachymeres-in-english/pull/18) |
 | III.19 | Τῷ μέντοι γε βασιλεῖ | [211–214](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=221) | [Translation](19.md) | [Merged PR #19](https://github.com/swarmland/pachymeres-in-english/pull/19) |
 | III.20 | Τότε τοίνυν καὶ πάλιν | [214–215](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) | [Translation](20.md) | [Merged PR #20](https://github.com/swarmland/pachymeres-in-english/pull/20) |
-| III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | [Chapter draft](21.md) | Open |
+| III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | [Translation](21.md) | [Merged PR #21](https://github.com/swarmland/pachymeres-in-english/pull/21) |
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | [Chapter draft](22.md) | Open |
 | III.23 | Οὕτω τοίνυν ἐκείνων κακουμένων | [223–225](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=235) | [Chapter draft](23.md) | Open |
 | III.24 | Συμβαίνει δέ τι κατὰ τὴν πόλιν | [225–229](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=237) | [Chapter draft](24.md) | Open |
