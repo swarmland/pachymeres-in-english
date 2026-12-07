@@ -19,7 +19,7 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.9 | ἐδόκει γοῦν πρὸς τὰ παριστάντα | [186–190](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=196) | [Translation](09.md) | [Merged PR #9](https://github.com/swarmland/pachymeres-in-english/pull/9) |
 | III.10 | Τότε δ’ ἐνευκαιρήσας | [190–192](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=200) | [Partial draft](10.md) | Open · [Partial review merged](https://github.com/swarmland/pachymeres-in-english/pull/10) |
 | III.11 | Τότε δὲ καὶ αἰτίας | [192–193](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | [Translation](11.md) | [Merged PR #11](https://github.com/swarmland/pachymeres-in-english/pull/11) |
-| III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | [Partial draft](12.md) | Open · [Partial review merged](https://github.com/swarmland/pachymeres-in-english/pull/12) |
+| III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | [Translation](12.md) | [Initial chapter review](https://github.com/swarmland/pachymeres-in-english/pull/12) |
 | III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | [Translation](13.md) | [Merged PR #13](https://github.com/swarmland/pachymeres-in-english/pull/13) |
 | III.14 | Τὸ μέντοι περὶ τὸν παῖδα | [201–204](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=211) | [Translation](14.md) | [Merged PR #14](https://github.com/swarmland/pachymeres-in-english/pull/14) |
 | III.15 | Ἀμέλει τοι καὶ μικρὸν | [204–205](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=214) | [Translation](15.md) | [Merged PR #15](https://github.com/swarmland/pachymeres-in-english/pull/15) |
@@ -39,14 +39,11 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 
 ## Untranslated passages
 
-Four bracketed omissions remain in the paired text. The chapter reviews cover the surrounding passages, and the complete-run audit remains open.
+One bracketed omission remains in the paired text. The chapter review covers the surrounding passages, and the complete-run audit remains open.
 
 | Chapter | Omitted span | Where the paired text resumes |
 |---|---|---|
 | [III.10](10.md) | [192.4–5](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At τοὺς ὀφθαλμοὺς on 192.5, with the injury to John’s eyes and his gradual loss of sight. |
-| [III.12](12.md) | [196.2–4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At βάλλεσθαι on 196.4, with the soldiers unable to hit the villagers in return. |
-| [III.12](12.md) | [196.7, after ἐγγίζοντας](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.8, with the failure of the fire to dislodge the villagers. |
-| [III.12](12.md) | [197.8–10, after ἔχοντας](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207) | At κατολιγωρεῖν on 197.10, with the soldiers paying too little heed. |
 
 ## Dates in the edition’s chronological table
 
