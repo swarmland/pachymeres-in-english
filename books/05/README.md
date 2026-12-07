@@ -6,3 +6,4 @@ Book V opens under Ε. on [printed p. 336](https://upload.wikimedia.org/wikipedi
 | --- | --- | --- | --- |
 | V.1 | Οὕτω μὲν οὖν | [336.4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=348)–[337.13](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=349) | [Translation](01.md) |
 | V.2 | Τὰ μέντοι τῆς ἐκκλησίας ἐνόσει περιφανῶς | [337.14](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=349)–[342.15](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=354) | [Translation](02.md) |
+| V.3 | Καὶ μετὰ μικρὸν τῆς τοῦ βασιλέως | [342.16](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=354)–[344.12](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=356) | [Translation](03.md) |
