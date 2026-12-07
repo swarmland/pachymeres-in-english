@@ -26,7 +26,7 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.16 | Τότε τοίνυν τοῖς ἀδελφοῖς | [205–207](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=215) | [Translation](16.md) | [Merged PR #16](https://github.com/swarmland/pachymeres-in-english/pull/16) |
 | III.17 | ἦν δ’ εὐδοκιμῶν | [207–209](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=217) | [Translation](17.md) | [Merged PR #17](https://github.com/swarmland/pachymeres-in-english/pull/17) |
 | III.18 | Οὐ μὴν ἀλλ’ οὐδ’ | [209–211](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=219) | [Translation](18.md) | [Merged PR #18](https://github.com/swarmland/pachymeres-in-english/pull/18) |
-| III.19 | Τῷ μέντοι γε βασιλεῖ | [211–214](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=221) | [Chapter draft](19.md) | Open |
+| III.19 | Τῷ μέντοι γε βασιλεῖ | [211–214](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=221) | [Translation](19.md) | [Merged PR #19](https://github.com/swarmland/pachymeres-in-english/pull/19) |
 | III.20 | Τότε τοίνυν καὶ πάλιν | [214–215](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=224) | [Chapter draft](20.md) | Open |
 | III.21 | Τὸν μέντοι γε δεσπότην | [215–221](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=225) | [Chapter draft](21.md) | Open |
 | III.22 | Ἐνόσει δὲ τὰ τῶν Βουκελλαρίων | [221–223](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=233) | [Chapter draft](22.md) | Open |
