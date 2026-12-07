@@ -21,8 +21,8 @@ The Latin beneath the Greek is a translation by Petrus Possinus. In § VI of his
 | III.11 | Τότε δὲ καὶ αἰτίας | [192–193](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | [Translation](11.md) | [Merged PR #11](https://github.com/swarmland/pachymeres-in-english/pull/11) |
 | III.12 | παρ’ ἣν αἰτίαν | [193–199](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=203) | [Partial draft](12.md) | Open · [Partial review merged](https://github.com/swarmland/pachymeres-in-english/pull/12) |
 | III.13 | ἐπλειονέκτουν δὲ μᾶλλον | [199–201](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=209) | [Translation](13.md) | [Merged PR #13](https://github.com/swarmland/pachymeres-in-english/pull/13) |
-| III.14 | Τὸ μέντοι περὶ τὸν παῖδα | [201–204](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=211) | [Chapter draft](14.md) | Open |
-| III.15 | Ἀμέλει τοι καὶ μικρὸν | [204–205](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=214) | [Chapter draft](15.md) | Open |
+| III.14 | Τὸ μέντοι περὶ τὸν παῖδα | [201–204](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=211) | [Translation](14.md) | [Merged PR #14](https://github.com/swarmland/pachymeres-in-english/pull/14) |
+| III.15 | Ἀμέλει τοι καὶ μικρὸν | [204–205](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=214) | [Translation](15.md) | [Merged PR #15](https://github.com/swarmland/pachymeres-in-english/pull/15) |
 | III.16 | Τότε τοίνυν τοῖς ἀδελφοῖς | [205–207](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=215) | [Chapter draft](16.md) | Open |
 | III.17 | ἦν δ’ εὐδοκιμῶν | [207–209](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=217) | [Chapter draft](17.md) | Open |
 | III.18 | Οὐ μὴν ἀλλ’ οὐδ’ | [209–211](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=219) | [Chapter draft](18.md) | Open |
