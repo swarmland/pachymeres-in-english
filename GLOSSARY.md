@@ -47,3 +47,9 @@ The Greek forms below retain the case used in the cited passage. The English col
 | Nikephoros | ὁ δέ γε Νικηφόρος | The widowed despot to whom Anna is betrothed. | [III.27, 243.7–12](books/03/27.md) |
 | Nogas | Νογᾷ | Ruler of the western Tocharoi. The emperor gives him his daughter Euphrosyne. | [III.5, 180.8–14](books/03/05.md) |
 | Nogas | ὁ γὰρ Νογᾶς | The account of an earlier period says that the marriage alliance still lay in the future. | [III.25, 231.10–19](books/03/25.md) |
+
+## Peoples
+
+| English | Greek in context | Identification | Passage |
+|---|---|---|---|
+| Persians | πρὸς Πέρσας · τῶν Περσῶν | Pachymeres’s designation for Anatolian Turks in this passage. | [III.13, 201.8 and 201.16](books/03/13.md#notes-on-the-text) |
