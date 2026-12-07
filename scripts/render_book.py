@@ -1,11 +1,12 @@
-"""Render the project's Book III Markdown tables as a standalone reading copy."""
+"""Render the project's parallel Markdown tables as a standalone reading copy."""
 import argparse
 import re
 from html import escape
 from itertools import groupby
 from pathlib import Path
 
-BOOK = Path(__file__).resolve().parents[1] / "books" / "03"
+BOOKS = Path(__file__).resolve().parents[1] / "books"
+BOOK_DIRECTORIES = {"III": "03", "IV": "04"}
 FACSIMILE = "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf"
 INLINE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)|\*\*(.+?)\*\*|\*([^*]+)\*")
 
@@ -83,10 +84,11 @@ def blocks(source, anchors, chapter_anchor=None):
             yield "<p>" + inline(" ".join(lines), anchors) + "</p>"
 
 
-def render():
-    index = (BOOK / "README.md").read_text(encoding="utf-8")
-    names = re.findall(r"^\| III\.\d+ .*?\]\((\d+\.md)\)", index, re.M)
-    if not names or len(set(names)) != len(names) or set(names) != {p.name for p in BOOK.glob("[0-9]*.md")}:
+def render(book="III"):
+    directory = BOOKS / BOOK_DIRECTORIES[book]
+    index = (directory / "README.md").read_text(encoding="utf-8")
+    names = re.findall(rf"^\| {book}\.\d+ .*?\]\((\d+\.md)\)", index, re.M)
+    if not names or len(set(names)) != len(names) or set(names) != {p.name for p in directory.glob("[0-9]*.md")}:
         raise ValueError("Index and chapter files disagree")
     chapters = {name: "chapter-" + name[:-3] for name in names}
     anchors = dict(chapters)
@@ -103,12 +105,12 @@ td,th{padding:.55em .8em;border-bottom:1px solid #ccc;text-align:left;vertical-a
 section td:nth-child(2),section td:nth-child(3){width:45%;min-width:13em}
 section{margin-top:3rem}li{margin-bottom:.45em}
 @media print{body{max-width:none}.scroll{overflow:visible}section{break-before:page}}
-</style></head><body><main><nav id="contents" aria-label="Book III contents">"""
+</style></head><body><main><nav id="contents" aria-label="Book III contents">""".replace("Book III", f"Book {book}")
     yield from blocks(index, anchors)
     yield "</nav>"
     for name, anchor in chapters.items():
         yield f'<section id="{anchor}">'
-        yield from blocks((BOOK / name).read_text(encoding="utf-8"), anchors, anchor)
+        yield from blocks((directory / name).read_text(encoding="utf-8"), anchors, anchor)
         yield '<p><a href="#contents">Return to contents</a></p></section>'
     yield "</main></body></html>"
 
@@ -116,5 +118,6 @@ section{margin-top:3rem}li{margin-bottom:.45em}
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="destination HTML file")
+    parser.add_argument("--book", choices=BOOK_DIRECTORIES, default="III", help="book to render (default: III)")
     args = parser.parse_args()
-    args.output.write_text("\n".join(render()) + "\n", encoding="utf-8")
+    args.output.write_text("\n".join(render(args.book)) + "\n", encoding="utf-8")
