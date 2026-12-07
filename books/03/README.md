@@ -45,7 +45,7 @@ Four bracketed omissions remain in the paired text. The chapter reviews cover th
 |---|---|---|
 | [III.10](10.md) | [192.4–6](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=202) | At 192.6, with the gradual loss of John’s sight. |
 | [III.12](12.md) | [196.2–4](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.5, with the soldiers at a loss. |
-| [III.12](12.md) | [196.6–7](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.8, with the failure of the fire to dislodge the villagers. |
+| [III.12](12.md) | [196.7, after ἐγγίζοντας](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=206) | At 196.8, with the failure of the fire to dislodge the villagers. |
 | [III.12](12.md) | [197.7–10](https://upload.wikimedia.org/wikipedia/commons/a/aa/Pachymeres_I_1835.pdf#page=207) | At 197.10, with fear of danger on every side. |
 
 ## Dates in the edition’s chronological table
